@@ -1,0 +1,6 @@
+{
+  "name": "NagaraRakshak",
+  "description": "See It. Report It. Solve It. Bengaluru's transparent civic issue reporting, community verification, and municipal resolution platform.",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
